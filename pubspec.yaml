@@ -1,0 +1,29 @@
+name: lumino_grid
+description: "NeonFlow: Cyber Puzzle - A neon-themed Tetris game"
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.10.1
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  flutter_riverpod: ^2.5.1
+  shared_preferences: ^2.2.2
+  flutter_animate: ^4.5.0
+  audioplayers: ^6.0.0
+  in_app_purchase: ^3.1.11
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/audio/
+    - assets/audio/music/
+    - assets/audio/sfx/
